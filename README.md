@@ -9,9 +9,9 @@ fares - student on the path to cybersecurity
 ┌──(skalzy㉿github)-[~]
 └─$ cat focus.txt
 [+] Web security & the OWASP Top 10
-[+] Pentesting & CTF challenges
+[+] Pentesting & CTF challenges, Tryhackme...
 [+] Networking: DNS, TLS, HTTP
-[+] AI and how it is changing security
+[+] Cybersecurity path, SOC
 
 ┌──(skalzy㉿github)-[~]
 └─$ cat status.txt
